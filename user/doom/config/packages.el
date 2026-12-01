@@ -42,9 +42,9 @@
            :repo "https://git.sr.ht/~meow_king/typst-ts-mode"))
 (package! ox-typst)
 
-(package! codex
-  :recipe (:host nil
-           :repo "https://github.com/benthamite/codex"))
+(package! emacs-opencode
+  :recipe (:host github 
+           :repo "jdormit/emacs-opencode"))
 
 (package! pest-mode
   :recipe (:host github
