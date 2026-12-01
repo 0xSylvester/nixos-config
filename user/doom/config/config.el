@@ -438,6 +438,20 @@
 
 (add-hook! 'typst-ts-mode-hook #'lsp!)
 
+(use-package! typst-overlay
+  :ensure t
+  :custom
+  ;; Report equations that fail to compile to Flymake in Typst
+  ;; buffers too, not only in org buffers (see below)
+  (typst-overlay-use-flymake t)
+  ;; Optional: shown values are the defaults
+  (typst-overlay-scale 1.0)
+  (typst-overlay-max-active-compiles 8)
+  (typst-overlay-idle-refresh-delay 0.25)
+  :hook ((typst-ts-mode . typst-overlay-mode)
+         (typst-ts-mode . flymake-mode)
+         (org-mode . typst-overlay-mode)))
+
 (setq lsp-rust-analyzer-linked-projects ["Cargo.toml"])
 
 (use-package! ox-reveal)
@@ -455,5 +469,3 @@
   (openwith-mode 1)
   (setq openwith-associations
         '(("\\.pdf\\'" "zathura" (file)))))
-
-(use-package codex)

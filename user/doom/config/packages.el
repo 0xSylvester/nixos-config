@@ -41,6 +41,9 @@
   :recipe (:host nil
            :repo "https://git.sr.ht/~meow_king/typst-ts-mode"))
 (package! ox-typst)
+(package! typst-overlay
+  :recipe (:host nil
+           :repo "https://github.com/hesampakdaman/typst-overlay"))
 
 (package! emacs-opencode
   :recipe (:host github 
