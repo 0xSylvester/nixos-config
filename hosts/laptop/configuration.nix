@@ -97,7 +97,6 @@
       libreoffice
       devenv
       ghostty
-      codex
       opencode
 
       inputs.prism-launcher.packages.${system}.default
