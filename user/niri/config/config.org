@@ -1,5 +1,3 @@
-#+title: Config
-
 * Table Of Content :TOC:QUOTE:
 #+BEGIN_QUOTE
 - [[#intro][Intro]]
@@ -184,7 +182,7 @@ animations {}
 ** Spawn
 #+begin_src kdl :tangle config.kdl
 binds {
-    Mod+Return hotkey-overlay-title="Open a Terminal: Ghostty" { spawn "ghostty"; }
+    Mod+Space hotkey-overlay-title="Open a Terminal: Ghostty" { spawn "ghostty"; }
     Mod+D hotkey-overlay-title="Run Application Launcher " { spawn-sh "noctalia-shell ipc call launcher toggle "; }
     //Mod+Shift+D hotkey-overlay-title="Run an Application: wofi" { spawn-sh "wofi --show drun";}
     Super+X hotkey-overlay-title="Lock the Screen" { spawn-sh "noctalia-shell ipc call lockScreen lock "; }
